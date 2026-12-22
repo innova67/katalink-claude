@@ -33,8 +33,8 @@ A Katalink store on the Pro, Enterprise or Custom plan, or in its free trial.
 
 ## More
 
-- Documentation: https://katalink.app/conector
-- Help: https://katalink.app/conector#ayuda
+- Documentation: https://katalink.app/en/conector
+- Help: https://katalink.app/en/conector#ayuda
 - Privacy: https://katalink.app/privacidad · Terms: https://katalink.app/terminos
 
 ---

@@ -1,15 +1,16 @@
 {
   "name": "katalink",
   "displayName": "Katalink",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Your Katalink store in Claude: sales, inventory, prices and the catalog, with the same permissions you have in the dashboard.",
   "author": { "name": "Katalink", "url": "https://katalink.app" },
-  "homepage": "https://katalink.app/conector",
+  "homepage": "https://katalink.app/en/conector",
+  "repository": "https://github.com/innova67/katalink-claude",
   "license": "UNLICENSED",
   "keywords": ["katalink", "online store", "inventory", "sales", "catalog", "latin america", "bolivia", "tienda online", "inventario", "ventas"],
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://katalink.app/conector",
-  "supportUrl": "https://katalink.app/conector#ayuda",
+  "documentationUrl": "https://katalink.app/en/conector",
+  "supportUrl": "https://katalink.app/en/conector#ayuda",
   "privacyPolicyUrl": "https://katalink.app/privacidad",
   "termsOfServiceUrl": "https://katalink.app/terminos"
 }
