@@ -1,0 +1,15 @@
+{
+  "name": "katalink",
+  "owner": {
+    "name": "Katalink",
+    "url": "https://katalink.app"
+  },
+  "description": "The Katalink plugin: your online store, inventory and sales, from Claude.",
+  "plugins": [
+    {
+      "name": "katalink",
+      "source": "./",
+      "description": "Your Katalink store in Claude: sales, inventory, prices and the catalog, with the same permissions you have in the dashboard."
+    }
+  ]
+}
