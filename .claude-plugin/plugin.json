@@ -1,8 +1,8 @@
 {
   "name": "katalink",
   "displayName": "Katalink",
-  "version": "1.0.3",
-  "description": "Your Katalink store in Claude: sales, inventory, prices and the catalog, with the same permissions you have in the dashboard.",
+  "version": "1.0.4",
+  "description": "Your Katalink store in Claude: sales, inventory, prices and the catalog, with the same permissions you have in the dashboard. It can publish changes to your store and delete products and photos, with your confirmation before deleting.",
   "author": { "name": "Katalink", "url": "https://katalink.app" },
   "homepage": "https://katalink.app/en/conector",
   "repository": "https://github.com/innova67/katalink-claude",
